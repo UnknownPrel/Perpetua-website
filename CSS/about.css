@@ -1,0 +1,41 @@
+/* About Us section */
+
+.about{
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:48px
+}
+
+.about h3{
+  font-size:1.4rem;
+  color:var(--deep);
+  margin:24px 0 10px
+}
+
+.about p+p{
+  margin-top:14px
+}
+
+.values{
+  list-style:none;
+  border-top:2px solid var(--deep)
+}
+
+.values li{
+  padding:14px 0;
+  border-bottom:1px solid var(--line)
+}
+
+.values b{
+  display:block;
+  font-family:"Times New Roman",serif;
+  font-size:1.2rem;
+  color:var(--deep)
+}
+
+@media (max-width:760px){
+  .about{
+    grid-template-columns:1fr;
+    gap:32px
+  }
+}

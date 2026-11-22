@@ -1,0 +1,66 @@
+/* Home section */
+
+.hero-section{
+  padding:88px 0 80px
+}
+
+.hero{
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:48px;
+  align-items:center
+}
+
+.hero h1{
+  font-size:clamp(2.2rem,5vw,3.6rem);
+  color:var(--deep);
+  margin-bottom:18px
+}
+
+.hero p{
+  font-size:1.1rem;
+  max-width:34em;
+  margin-bottom:28px
+}
+
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px
+}
+
+.panel{
+  background:var(--deep);
+  color:var(--white);
+  border-radius:8px;
+  padding:28px
+}
+
+.panel h2{
+  font-size:1.4rem;
+  margin-bottom:14px
+}
+
+.panel ul{
+  list-style:none
+}
+
+.panel li{
+  display:flex;
+  justify-content:space-between;
+  gap:12px;
+  padding:10px 0;
+  border-top:1px solid rgba(255,255,255,.2)
+}
+
+.panel b{
+  color:var(--mist);
+  text-align:right
+}
+
+@media (max-width:760px){
+  .hero{
+    grid-template-columns:1fr;
+    gap:32px
+  }
+}

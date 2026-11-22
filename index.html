@@ -1,56 +1,338 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Local Internet Service Provider Plan Inquiry</title>
-    <link rel="stylesheet" href="CSS/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uni Fiber | Fiber Internet Plans in the Philippines</title>
+<meta name="description" content="Reliable, affordable fiber internet for homes and businesses.">
+
+<!-- ===== STYLESHEETS: shared files first, then one file per section ===== -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/plans.css">
+<link rel="stylesheet" href="css/announcements.css">
+<link rel="stylesheet" href="css/about.css">
+<link rel="stylesheet" href="css/contact.css">
 </head>
 <body>
 
-    <header class="header">
-        <img class="logo" src="images/profile.webp" alt="Premium Fiber">
-        <h1 class="bname">Premium Fiber</h1>
-        <p class="description">An Internet Service Provider (ISP) that provides a community-focused internet
-        service and solutions dedicated to delivering reliable, high-speed connectivity and
-        tailored internet solutions to meet our client’s specific needs..</p>
-
-    </header>
-
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#plans">Plan</a>
-        <a href="#announcement">Announcements</a>
-        <a href="aboutus">About Us</a>
-        <a href="#contact">Contact</a>
+<!-- ===== HEADER: logo and navigation menu ===== -->
+<header>
+  <div class="bar">
+    <a class="brand" href="#home"><img src="images/logo.png" alt="Uni Fiber home"></a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#plans">Internet Plans</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
+  </div>
+</header>
 
-    <main>
-        <section id="plans">
-            <h2>Featured Plans</h2>
-            <p>Sulit plans that suits to your needs!</p>
-            <p class="note">These are featured plans, you may see other sulit plans in the plan page. Thank you!</p>
+<main>
 
-            <div class="card">
-                <h3>Plan 500</h3>
-                <p>50 Mbps</p>
-                <input class="plan500" type="submit" value="Inquire">
-            </div>
+<!-- ===== HOME: overview of the business (hero) ===== -->
+<section id="home" class="hero-section bg-pale">
+  <div class="wrap hero">
+    <div>
+      <h1>Reliable fiber internet, close to home.</h1>
+      <p>Uni Fiber brings fast, affordable and dependable internet to households, students, remote workers and local businesses, with support from people in your own community.</p>
+      <div class="actions">
+        <a class="btn" href="#plans">See all plans</a>
+        <a class="btn ghost" href="#contact">Ask a question</a>
+      </div>
+    </div>
+    <aside class="panel" aria-label="Why Uni Fiber">
+      <h2>Why Uni Fiber</h2>
+      <ul>
+        <li><span>Data</span><b>Unlimited on every plan</b></li>
+        <li><span>Outage hotline</span><b>24/7</b></li>
+        <li><span>Pasko Promo</span><b>Free installation</b></li>
+      </ul>
+    </aside>
+  </div>
+</section>
 
-            <div class="card">
-                <h3>Plan 999</h3>
-                <p>100 Mbps</p>
-                <input type="submit" value="Inquire">
-            </div>
+<!-- ===== HOME: featured plans (3 highlighted plans) ===== -->
+<section id="featured-plans">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 class="title">Featured plans</h2>
+      <a class="text-link" href="#plans">View all available plans</a>
+    </div>
+    <div class="plans">
+      <article class="plan best" data-plan-id="home-50" data-speed="50" data-price="1199">
+        <h3>Uni Home 50</h3>
+        <p class="speed">50 <small>Mbps</small></p>
+        <p class="price">₱1,199 per month</p>
+        <ul>
+        <li>For streaming and video calls</li>
+        <li>4 to 6 devices</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn" href="#plan-inquiry">Inquire</a>
+      </article>
+      <article class="plan" data-plan-id="home-100" data-speed="100" data-price="1699">
+        <h3>Uni Home 100</h3>
+        <p class="speed">100 <small>Mbps</small></p>
+        <p class="price">₱1,699 per month</p>
+        <ul>
+        <li>For remote work and online gaming</li>
+        <li>7 to 10 devices</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+      <article class="plan" data-plan-id="biz-200" data-speed="200" data-price="2999">
+        <h3>Uni Business 200</h3>
+        <p class="speed">200 <small>Mbps</small></p>
+        <p class="price">₱2,999 per month</p>
+        <ul>
+        <li>For point-of-sale and cloud tools</li>
+        <li>Priority uptime support</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+    </div>
+  </div>
+</section>
 
-            <div class="card featured">
-                <h3>Plan 1299</h3>
-                <p>150 Mbps</p>
-                <input type="submit" value="Inquire">
-            </div>
-        </section>
+<!-- ===== INTERNET PLANS: all available plans ===== -->
+<section id="plans" class="bg-pale">
+  <div class="wrap">
+    <h2 class="title">Internet plans available</h2>
+    <p class="lead">Every plan comes with unlimited data. Compare speeds and prices, then send an inquiry for the one that fits you.</p>
 
-    <footer>
-        <p>© freylje@gmail.com - Local Internet Service Provider Plan Inquiry </p>
-    </footer>
+    <!-- Home plans -->
+    <div class="group" id="home-plans">
+      <h3 class="group-title">Home plans</h3>
+      <div class="plans">
+      <article class="plan" data-plan-id="home-25" data-speed="25" data-price="799">
+        <h3>Uni Home 25</h3>
+        <p class="speed">25 <small>Mbps</small></p>
+        <p class="price">₱799 per month</p>
+        <ul>
+        <li>For browsing, email and online classes</li>
+        <li>1 to 3 devices</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+      <article class="plan best" data-plan-id="home-50" data-speed="50" data-price="1199">
+        <h3>Uni Home 50</h3>
+        <p class="speed">50 <small>Mbps</small></p>
+        <p class="price">₱1,199 per month</p>
+        <ul>
+        <li>For streaming and video calls</li>
+        <li>4 to 6 devices</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn" href="#plan-inquiry">Inquire</a>
+      </article>
+      <article class="plan" data-plan-id="home-100" data-speed="100" data-price="1699">
+        <h3>Uni Home 100</h3>
+        <p class="speed">100 <small>Mbps</small></p>
+        <p class="price">₱1,699 per month</p>
+        <ul>
+        <li>For remote work and online gaming</li>
+        <li>7 to 10 devices</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+      <article class="plan" data-plan-id="home-300" data-speed="300" data-price="2499">
+        <h3>Uni Home 300</h3>
+        <p class="speed">300 <small>Mbps</small></p>
+        <p class="price">₱2,499 per month</p>
+        <ul>
+        <li>For large households and heavy streaming</li>
+        <li>10 or more devices</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+      </div>
+    </div>
+
+    <!-- Business plans -->
+    <div class="group" id="business-plans">
+      <h3 class="group-title">Business plans</h3>
+      <div class="plans">
+      <article class="plan" data-plan-id="biz-200" data-speed="200" data-price="2999">
+        <h3>Uni Business 200</h3>
+        <p class="speed">200 <small>Mbps</small></p>
+        <p class="price">₱2,999 per month</p>
+        <ul>
+        <li>For point-of-sale and cloud tools</li>
+        <li>Priority uptime support</li>
+        <li>Unlimited data</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+      <article class="plan" data-plan-id="biz-500" data-speed="500" data-price="5499">
+        <h3>Uni Business 500</h3>
+        <p class="speed">500 <small>Mbps</small></p>
+        <p class="price">₱5,499 per month</p>
+        <ul>
+        <li>For offices with many users</li>
+        <li>Static IP on request</li>
+        <li>Priority uptime support</li>
+        </ul>
+        <a class="btn ghost" href="#plan-inquiry">Inquire</a>
+      </article>
+      </div>
+    </div>
+    <p class="note">Prices are in Philippine pesos and include VAT. Availability depends on your address.</p>
+  </div>
+</section>
+
+<!-- ===== INTERNET PLANS: comparison table ===== -->
+<section id="compare">
+  <div class="wrap">
+    <h2 class="title">Compare at a glance</h2>
+    <p class="lead">All plans side by side.</p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Speed</th><th>Monthly price</th><th>Best for</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Uni Home 25</td><td>25 Mbps</td><td>₱799</td><td>browsing, email and online classes</td></tr>
+          <tr><td>Uni Home 50</td><td>50 Mbps</td><td>₱1,199</td><td>streaming and video calls</td></tr>
+          <tr><td>Uni Home 100</td><td>100 Mbps</td><td>₱1,699</td><td>remote work and online gaming</td></tr>
+          <tr><td>Uni Home 300</td><td>300 Mbps</td><td>₱2,499</td><td>large households and heavy streaming</td></tr>
+          <tr><td>Uni Business 200</td><td>200 Mbps</td><td>₱2,999</td><td>point-of-sale and cloud tools</td></tr>
+          <tr><td>Uni Business 500</td><td>500 Mbps</td><td>₱5,499</td><td>offices with many users</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ANNOUNCEMENTS: service updates and promotions ===== -->
+<section id="announcements" class="bg-pale">
+  <div class="wrap">
+    <h2 class="title">Announcements</h2>
+    <p class="lead">Service updates, maintenance schedules and promotions in one place.</p>
+    <div class="news">
+      <article class="item alert">
+        <time datetime="2026-11-22">Nov 22, 2026</time>
+        <div>
+          <h3>Scheduled network maintenance</h3>
+          <p>Short interruptions are expected from 1:00 AM to 4:00 AM while we upgrade our fiber equipment. Service returns to normal once the work is done.</p>
+        </div>
+      </article>
+      <article class="item alert">
+        <time datetime="2026-11-12">Nov 12, 2026</time>
+        <div>
+          <h3>Typhoon season service advisory</h3>
+          <p>During strong typhoons and storm signals, field visits may be delayed for the safety of our technicians. Outage reports are still accepted around the clock through our hotline.</p>
+        </div>
+      </article>
+      <article class="item">
+        <time datetime="2026-11-10">Nov 10, 2026</time>
+        <div>
+          <h3>Pasko Promo: free installation</h3>
+          <p>New subscribers to Uni Home 50 and above get free installation and a free Wi-Fi router until December 31, 2026.</p>
+        </div>
+      </article>
+      <article class="item">
+        <time datetime="2026-11-01">Nov 1, 2026</time>
+        <div>
+          <h3>Holiday office schedule</h3>
+          <p>Our office will be closed on December 25 and December 30. The support hotline stays open on both days.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT US: background, goals and values ===== -->
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2 class="title">About Uni Fiber</h2>
+      <h3>Our background</h3>
+      <p>Uni Fiber delivers reliable, high-speed connectivity and internet solutions shaped around what our clients actually need. We are built on affordability and network reliability, with responsive, client-centered service.</p>
+      <h3>Our goals</h3>
+      <p>We want to make choosing an internet plan clear and easy, keep our network dependable for daily work, study and sales, and keep our neighbors informed with timely service updates.</p>
+    </div>
+    <ul class="values">
+      <li><b>Affordability</b>Fair prices that families and small businesses can sustain.</li>
+      <li><b>Reliability</b>A stable network built for daily work, study and sales.</li>
+      <li><b>Community</b>Local support that answers when you need help.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== CONTACT: office details, plan inquiry form, message form ===== -->
+<section id="contact" class="bg-pale">
+  <div class="wrap">
+    <h2 class="title">Contact us</h2>
+    <p class="lead">Send a question or request a plan. We reply as soon as we can.</p>
+    <div class="contact">
+
+      <!-- Contact information and location -->
+      <div class="info">
+        <p><b>Office address</b>2F Uni Fiber Center, Mabini Street, Barangay San Isidro, Quezon City, Metro Manila 1100</p>
+        <p><b>Phone</b>(02) 8555 0142</p>
+        <p><b>Mobile (Viber / SMS)</b>0917 555 0142</p>
+        <p><b>Email</b>hello@unifiber.ph</p>
+        <p><b>Office hours</b>Monday to Saturday, 8:00 AM to 5:00 PM</p>
+        <p><b>Technical support</b>24/7 hotline for outage reports</p>
+        <p><b>Service coverage area</b>Barangay San Isidro, Barangay Bagumbayan, Barangay Pag-asa and nearby subdivisions in Quezon City</p>
+      </div>
+
+      <div class="forms">
+        <!-- Plan inquiry form -->
+        <form id="plan-inquiry" action="#" method="post">
+          <h3>Plan inquiry</h3>
+          <label for="inq-name">Full name</label>
+          <input id="inq-name" name="name" type="text" required>
+          <label for="inq-contact">Phone or email</label>
+          <input id="inq-contact" name="contact" type="text" required>
+          <label for="inq-address">Installation address</label>
+          <input id="inq-address" name="address" type="text" required>
+          <label for="inq-plan">Plan</label>
+          <select id="inq-plan" name="plan">
+          <option value="home-25">Uni Home 25</option>
+          <option value="home-50" selected>Uni Home 50</option>
+          <option value="home-100">Uni Home 100</option>
+          <option value="home-300">Uni Home 300</option>
+          <option value="biz-200">Uni Business 200</option>
+          <option value="biz-500">Uni Business 500</option>
+          </select>
+          <button class="btn" type="submit">Send plan inquiry</button>
+        </form>
+
+        <!-- Contact (message) form -->
+        <form id="contact-form" action="#" method="post">
+          <h3>Send a message</h3>
+          <label for="msg-name">Name</label>
+          <input id="msg-name" name="name" type="text" required>
+          <label for="msg-email">Email</label>
+          <input id="msg-email" name="email" type="email" required>
+          <label for="msg-text">Message</label>
+          <textarea id="msg-text" name="message" required></textarea>
+          <button class="btn" type="submit">Send message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>© 2026 Uni Fiber. Serving communities in Metro Manila.</footer>
+
+<!-- ===== JAVASCRIPT: linked but empty for now, add code in js/main.js later ===== -->
+<script src="js/main.js" defer></script>
 </body>
 </html>

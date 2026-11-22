@@ -1,0 +1,62 @@
+/* Layout: header, navigation, footer (used on every page) */
+
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:var(--white);
+  border-bottom:1px solid var(--line)
+}
+
+.bar{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px 24px;
+  padding:14px 24px;
+  max-width:1040px;
+  margin:0 auto
+}
+
+.brand{
+  display:inline-flex;
+  align-items:center
+}
+
+.brand img{
+  display:block;
+  height:42px;
+  width:auto
+}
+
+nav ul{
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 22px;
+  list-style:none
+}
+
+nav a{
+  text-decoration:none;
+  font-size:.95rem;
+  padding:4px 0;
+  border-bottom:2px solid transparent
+}
+
+nav a:hover{
+  border-color:var(--leaf)
+}
+
+nav a[aria-current="page"]{
+  border-color:var(--deep);
+  font-weight:700
+}
+
+footer{
+  background:var(--ink);
+  color:var(--mist);
+  text-align:center;
+  padding:22px 24px;
+  font-size:.9rem
+}

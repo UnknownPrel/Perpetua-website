@@ -1,0 +1,78 @@
+/* Base: colors, reset, typography, shared layout */
+
+:root{
+  --deep:#1E4D3B;
+  --leaf:#3E7B5B;
+  --mist:#A8C9B0;
+  --pale:#EAF1EA;
+  --ink:#14261E;
+  --white:#FFFFFF;
+  --line:#CFDDD2;
+  --muted:#4A5E53
+}
+
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0
+}
+
+html{
+  scroll-behavior:smooth
+}
+
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--ink);
+  background:var(--white);
+  line-height:1.6
+}
+
+h1,
+h2,
+h3{
+  font-family:"Times New Roman",Times,serif;
+  font-weight:700;
+  line-height:1.15
+}
+
+a{
+  color:inherit
+}
+
+:focus-visible{
+  outline:3px solid var(--leaf);
+  outline-offset:3px
+}
+
+.wrap{
+  max-width:1040px;
+  margin:0 auto;
+  padding:0 24px
+}
+
+section{
+  padding:72px 0;
+  scroll-margin-top:70px
+}
+
+.bg-pale{
+  background:var(--pale)
+}
+
+.title{
+  font-size:2rem;
+  color:var(--deep);
+  margin-bottom:8px
+}
+
+.lead{
+  max-width:38em;
+  margin-bottom:36px
+}
+
+@media (max-width:760px){
+  section{
+    padding:56px 0
+  }
+}

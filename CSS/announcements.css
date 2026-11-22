@@ -1,0 +1,38 @@
+/* Announcements (also used for the latest-news block on Home) */
+
+.news{
+  display:grid;
+  gap:16px
+}
+
+.item{
+  display:grid;
+  grid-template-columns:130px 1fr;
+  gap:20px;
+  background:var(--white);
+  border-left:5px solid var(--leaf);
+  padding:18px 22px;
+  border-radius:0 6px 6px 0
+}
+
+.item.alert{
+  border-left-color:var(--deep)
+}
+
+.item time{
+  font-weight:700;
+  color:var(--deep);
+  font-size:.95rem
+}
+
+.item h3{
+  font-size:1.15rem;
+  margin-bottom:4px
+}
+
+@media (max-width:760px){
+  .item{
+    grid-template-columns:1fr;
+    gap:4px
+  }
+}

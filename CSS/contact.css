@@ -1,0 +1,69 @@
+/* Contact section */
+
+.contact{
+  display:grid;
+  grid-template-columns:1fr 1.2fr;
+  gap:48px;
+  align-items:start
+}
+
+.info p{
+  margin-bottom:16px
+}
+
+.info b{
+  display:block;
+  color:var(--deep)
+}
+
+.forms{
+  display:grid;
+  gap:24px
+}
+
+form{
+  background:var(--white);
+  border:1px solid var(--line);
+  padding:28px;
+  border-radius:8px
+}
+
+form h3{
+  font-size:1.4rem;
+  color:var(--deep);
+  margin-bottom:6px
+}
+
+label{
+  display:block;
+  font-size:.9rem;
+  font-weight:700;
+  margin:12px 0 4px
+}
+
+input,
+select,
+textarea{
+  width:100%;
+  padding:10px 12px;
+  border:1px solid #9DB3A4;
+  border-radius:4px;
+  font:inherit;
+  background:var(--white)
+}
+
+textarea{
+  min-height:100px;
+  resize:vertical
+}
+
+form .btn{
+  margin-top:16px
+}
+
+@media (max-width:760px){
+  .contact{
+    grid-template-columns:1fr;
+    gap:32px
+  }
+}

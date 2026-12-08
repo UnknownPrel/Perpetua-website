@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Announcements | Uni Fiber</title>
+<meta name="description" content="Service advisories, maintenance schedules and promos from Uni Fiber.">
+<script>document.documentElement.classList.add("js")</script>
+
+<!-- ===== STYLESHEETS: shared files first, then this page's own file ===== -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/announcements.css">
+</head>
+<body>
+
+<!-- ===== HEADER: logo, navigation, mobile menu button ===== -->
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="Uni Fiber home"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plans.html">Internet Plans</a></li>
+        <li><a href="announcements.html" aria-current="page">Announcements</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Announcements</h1>
+    <p>Service updates, maintenance schedules and promotions in one place.</p>
+  </div>
+</section>
+
+<!-- ===== ANNOUNCEMENTS: filter buttons and list ===== -->
+<section id="announcement-list">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter announcements">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="advisory" aria-pressed="false">Advisories</button>
+      <button type="button" data-filter="promo" aria-pressed="false">Promotions</button>
+      <button type="button" data-filter="notice" aria-pressed="false">Notices</button>
+    </div>
+    <div class="news reveal">
+        <article class="item alert" data-group="advisory">
+          <time datetime="2026-12-14">Dec 14, 2026</time>
+          <div>
+            <h3>Scheduled network maintenance</h3>
+            <p>Short interruptions are expected from 1:00 AM to 4:00 AM while we upgrade our fiber equipment. Service returns to normal once the work is done.</p>
+          </div>
+        </article>
+        <article class="item alert" data-group="advisory">
+          <time datetime="2026-12-02">Dec 2, 2026</time>
+          <div>
+            <h3>Typhoon season service advisory</h3>
+            <p>During strong typhoons and storm signals, field visits may be delayed for the safety of our technicians. Outage reports are still accepted around the clock through our hotline.</p>
+          </div>
+        </article>
+        <article class="item" data-group="promo">
+          <time datetime="2026-12-01">Dec 1, 2026</time>
+          <div>
+            <h3>Pasko Promo: free installation</h3>
+            <p>New subscribers to Uni Home 50 and above get free installation and a free Wi-Fi router until December 31, 2026.</p>
+          </div>
+        </article>
+        <article class="item" data-group="notice">
+          <time datetime="2026-11-30">Nov 30, 2026</time>
+          <div>
+            <h3>Holiday office schedule</h3>
+            <p>Our office will be closed on December 25 and December 30. The support hotline stays open on both days.</p>
+          </div>
+        </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot">
+    <p>Uni Fiber: reliable fiber internet for homes and businesses in Maramag, Bukidnon.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plans.html">Internet Plans</a></li>
+      <li><a href="announcements.html">Announcements</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Uni Fiber. All rights reserved.</p>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="js/main.js" defer></script>
+<script src="js/filter.js" defer></script>
+</body>
+</html>

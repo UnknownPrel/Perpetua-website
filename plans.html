@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internet Plans | Uni Fiber</title>
+<meta name="description" content="All Uni Fiber home and business internet plans with speeds and prices.">
+<script>document.documentElement.classList.add("js")</script>
+
+<!-- ===== STYLESHEETS: shared files first, then this page's own file ===== -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/plans.css">
+</head>
+<body>
+
+<!-- ===== HEADER: logo, navigation, mobile menu button ===== -->
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="Uni Fiber home"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plans.html" aria-current="page">Internet Plans</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Internet plans available</h1>
+    <p>Every plan comes with unlimited data. Compare speeds and prices, then send an inquiry for the one that fits you.</p>
+  </div>
+</section>
+
+<!-- ===== INTERNET PLANS: filter buttons and all plans ===== -->
+<section id="all-plans">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter plans">
+      <button type="button" data-filter="all" aria-pressed="true">All plans</button>
+      <button type="button" data-filter="home" aria-pressed="false">Home</button>
+      <button type="button" data-filter="business" aria-pressed="false">Business</button>
+    </div>
+    <div class="plans reveal">
+        <article class="plan" data-group="home" data-plan-id="home-25" data-speed="25" data-price="799">
+          <h3>Uni Home 25</h3>
+          <p class="speed">25 <small>Mbps</small></p>
+          <p class="price">₱799 per month</p>
+          <ul>
+          <li>For browsing, email and online classes</li>
+          <li>1 to 3 devices</li>
+          <li>Unlimited data</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=home-25#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan best" data-group="home" data-plan-id="home-50" data-speed="50" data-price="1199">
+          <h3>Uni Home 50</h3>
+          <p class="speed">50 <small>Mbps</small></p>
+          <p class="price">₱1,199 per month</p>
+          <ul>
+          <li>For streaming and video calls</li>
+          <li>4 to 6 devices</li>
+          <li>Unlimited data</li>
+          </ul>
+          <a class="btn" href="contact.html?plan=home-50#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan" data-group="home" data-plan-id="home-100" data-speed="100" data-price="1699">
+          <h3>Uni Home 100</h3>
+          <p class="speed">100 <small>Mbps</small></p>
+          <p class="price">₱1,699 per month</p>
+          <ul>
+          <li>For remote work and online gaming</li>
+          <li>7 to 10 devices</li>
+          <li>Unlimited data</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=home-100#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan" data-group="home" data-plan-id="home-300" data-speed="300" data-price="2499">
+          <h3>Uni Home 300</h3>
+          <p class="speed">300 <small>Mbps</small></p>
+          <p class="price">₱2,499 per month</p>
+          <ul>
+          <li>For large households and heavy streaming</li>
+          <li>10 or more devices</li>
+          <li>Unlimited data</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=home-300#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan" data-group="business" data-plan-id="biz-100" data-speed="100" data-price="1999">
+          <h3>Uni Business 100</h3>
+          <p class="speed">100 <small>Mbps</small></p>
+          <p class="price">₱1,999 per month</p>
+          <ul>
+          <li>For small shops and cafés</li>
+          <li>Business-hours support</li>
+          <li>Unlimited data</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=biz-100#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan" data-group="business" data-plan-id="biz-200" data-speed="200" data-price="2999">
+          <h3>Uni Business 200</h3>
+          <p class="speed">200 <small>Mbps</small></p>
+          <p class="price">₱2,999 per month</p>
+          <ul>
+          <li>For point-of-sale and cloud tools</li>
+          <li>Priority uptime support</li>
+          <li>Unlimited data</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=biz-200#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan" data-group="business" data-plan-id="biz-500" data-speed="500" data-price="5499">
+          <h3>Uni Business 500</h3>
+          <p class="speed">500 <small>Mbps</small></p>
+          <p class="price">₱5,499 per month</p>
+          <ul>
+          <li>For offices with many users</li>
+          <li>Static IP on request</li>
+          <li>Priority uptime support</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=biz-500#plan-inquiry">Inquire</a>
+        </article>
+        <article class="plan" data-group="business" data-plan-id="biz-1000" data-speed="1000" data-price="9999">
+          <h3>Uni Business 1000</h3>
+          <p class="speed">1000 <small>Mbps</small></p>
+          <p class="price">₱9,999 per month</p>
+          <ul>
+          <li>For large offices and campuses</li>
+          <li>Dedicated support line</li>
+          <li>Static IP included</li>
+          </ul>
+          <a class="btn ghost" href="contact.html?plan=biz-1000#plan-inquiry">Inquire</a>
+        </article>
+    </div>
+    <p class="note">Prices are in Philippine pesos and include VAT. Availability depends on your address.</p>
+  </div>
+</section>
+
+<!-- ===== INTERNET PLANS: comparison table ===== -->
+<section id="compare" class="bg-pale">
+  <div class="wrap">
+    <h2 class="title reveal">Compare at a glance</h2>
+    <p class="lead reveal">All plans side by side.</p>
+    <div class="table-wrap reveal">
+      <table>
+        <thead>
+          <tr><th>Plan</th><th>Speed</th><th>Monthly price</th><th>Best for</th></tr>
+        </thead>
+        <tbody>
+            <tr data-group="home"><td>Uni Home 25</td><td>25 Mbps</td><td>₱799</td><td>browsing, email and online classes</td></tr>
+            <tr data-group="home"><td>Uni Home 50</td><td>50 Mbps</td><td>₱1,199</td><td>streaming and video calls</td></tr>
+            <tr data-group="home"><td>Uni Home 100</td><td>100 Mbps</td><td>₱1,699</td><td>remote work and online gaming</td></tr>
+            <tr data-group="home"><td>Uni Home 300</td><td>300 Mbps</td><td>₱2,499</td><td>large households and heavy streaming</td></tr>
+            <tr data-group="business"><td>Uni Business 100</td><td>100 Mbps</td><td>₱1,999</td><td>small shops and cafés</td></tr>
+            <tr data-group="business"><td>Uni Business 200</td><td>200 Mbps</td><td>₱2,999</td><td>point-of-sale and cloud tools</td></tr>
+            <tr data-group="business"><td>Uni Business 500</td><td>500 Mbps</td><td>₱5,499</td><td>offices with many users</td></tr>
+            <tr data-group="business"><td>Uni Business 1000</td><td>1000 Mbps</td><td>₱9,999</td><td>large offices and campuses</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CALL TO ACTION ===== -->
+<section class="cta">
+  <div class="wrap reveal">
+    <h2>Found a plan you like?</h2>
+    <p>Send a plan inquiry and we will confirm availability and installation for your address.</p>
+    <a class="btn" href="contact.html#plan-inquiry">Send a plan inquiry</a>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot">
+    <p>Uni Fiber: reliable fiber internet for homes and businesses in Maramag, Bukidnon.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plans.html">Internet Plans</a></li>
+      <li><a href="announcements.html">Announcements</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Uni Fiber. All rights reserved.</p>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="js/main.js" defer></script>
+<script src="js/filter.js" defer></script>
+</body>
+</html>

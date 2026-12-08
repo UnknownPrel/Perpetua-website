@@ -1,14 +1,4 @@
-/* Internet Plans section */
-
-.group+.group{
-  margin-top:48px
-}
-
-.group-title{
-  font-size:1.5rem;
-  color:var(--deep);
-  margin-bottom:16px
-}
+/* Internet Plans page */
 
 .table-wrap{
   overflow-x:auto;

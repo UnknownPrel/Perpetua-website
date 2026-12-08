@@ -1,11 +1,16 @@
-/* Layout: header, navigation, footer (used on every page) */
+/* Layout: header, navigation, mobile menu, footer */
 
 header{
   position:sticky;
   top:0;
-  z-index:10;
+  z-index:20;
   background:var(--white);
-  border-bottom:1px solid var(--line)
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .3s ease
+}
+
+header.scrolled{
+  box-shadow:0 4px 16px rgba(20,38,30,.12)
 }
 
 .bar{
@@ -14,9 +19,8 @@ header{
   align-items:center;
   justify-content:space-between;
   gap:8px 24px;
-  padding:14px 24px;
-  max-width:1040px;
-  margin:0 auto
+  min-height:var(--header-h);
+  padding:0 var(--pad)
 }
 
 .brand{
@@ -32,16 +36,16 @@ header{
 
 nav ul{
   display:flex;
-  flex-wrap:wrap;
-  gap:4px 22px;
+  gap:4px 28px;
   list-style:none
 }
 
 nav a{
+  display:inline-block;
   text-decoration:none;
-  font-size:.95rem;
-  padding:4px 0;
-  border-bottom:2px solid transparent
+  padding:6px 0;
+  border-bottom:2px solid transparent;
+  transition:border-color .2s ease
 }
 
 nav a:hover{
@@ -53,10 +57,67 @@ nav a[aria-current="page"]{
   font-weight:700
 }
 
+.nav-toggle{
+  display:none;
+  background:none;
+  border:2px solid var(--deep);
+  color:var(--deep);
+  border-radius:4px;
+  padding:6px 14px;
+  font:inherit;
+  font-weight:700;
+  cursor:pointer
+}
+
 footer{
   background:var(--ink);
   color:var(--mist);
-  text-align:center;
-  padding:22px 24px;
+  padding:40px 0 24px
+}
+
+.foot{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:20px 40px;
+  padding:0 var(--pad)
+}
+
+.foot ul{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 24px
+}
+
+.foot a{
+  text-decoration:none
+}
+
+.foot a:hover{
+  text-decoration:underline
+}
+
+.copy{
+  margin:24px var(--pad) 0;
+  padding-top:20px;
+  border-top:1px solid rgba(168,201,176,.25);
   font-size:.9rem
+}
+
+@media (max-width:760px){
+  .nav-toggle{
+    display:inline-block
+  }
+  nav{
+    display:none;
+    width:100%
+  }
+  .nav-open nav{
+    display:block;
+    padding-bottom:12px
+  }
+  nav ul{
+    flex-direction:column
+  }
 }

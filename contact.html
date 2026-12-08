@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Uni Fiber</title>
+<meta name="description" content="Contact Uni Fiber or send a plan inquiry.">
+<script>document.documentElement.classList.add("js")</script>
+
+<!-- ===== STYLESHEETS: shared files first, then this page's own file ===== -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+<!-- ===== HEADER: logo, navigation, mobile menu button ===== -->
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html"><img src="images/logo.png" alt="Uni Fiber home"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="plans.html">Internet Plans</a></li>
+        <li><a href="announcements.html">Announcements</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Contact us</h1>
+    <p>Send a question or request a plan. We reply as soon as we can.</p>
+  </div>
+</section>
+
+<!-- ===== CONTACT: office details and the two forms ===== -->
+<section id="contact-details">
+  <div class="wrap contact">
+
+    <!-- Contact information and location -->
+    <div class="info reveal">
+      <p><b>Office address</b>2F Uni Fiber Center, P2 Dologon, Maramag, Bukidnon</p>
+      <p><b>Phone</b>(02) 8555 0142</p>
+      <p><b>Mobile (Viber / SMS)</b>0917 555 0142</p>
+      <p><b>Email</b>hello@unifiber.ph</p>
+      <p><b>Office hours</b>Monday to Saturday, 8:00 AM to 5:00 PM</p>
+      <p><b>Technical support</b>24/7 hotline for outage reports</p>
+      <p><b>Service coverage area</b>Whole Maramag, Bukidnon</p>
+    </div>
+
+    <div class="forms reveal">
+      <!-- Plan inquiry form -->
+      <form id="plan-inquiry" data-form data-success="Thank you! Your plan inquiry was received. We will contact you soon." action="#" method="post" novalidate>
+        <h3>Plan inquiry</h3>
+          <div class="field">
+            <label for="inq-name">Full name</label>
+            <input id="inq-name" name="name" type="text">
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="inq-contact">Phone or email</label>
+            <input id="inq-contact" name="contact" type="text">
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="inq-address">Installation address</label>
+            <input id="inq-address" name="address" type="text">
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="inq-plan">Plan</label>
+            <select id="inq-plan" name="plan">
+              <option value="home-25">Uni Home 25</option>
+              <option value="home-50" selected>Uni Home 50</option>
+              <option value="home-100">Uni Home 100</option>
+              <option value="home-300">Uni Home 300</option>
+              <option value="biz-100">Uni Business 100</option>
+              <option value="biz-200">Uni Business 200</option>
+              <option value="biz-500">Uni Business 500</option>
+              <option value="biz-1000">Uni Business 1000</option>
+            </select>
+            <span class="error"></span>
+          </div>
+        <button class="btn" type="submit">Send plan inquiry</button>
+        <p class="form-status" role="status"></p>
+      </form>
+
+      <!-- Contact (message) form -->
+      <form id="contact-form" data-form data-success="Thank you! Your message was sent. We will reply soon." action="#" method="post" novalidate>
+        <h3>Send a message</h3>
+          <div class="field">
+            <label for="msg-name">Name</label>
+            <input id="msg-name" name="name" type="text">
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="msg-email">Email</label>
+            <input id="msg-email" name="email" type="email">
+            <span class="error"></span>
+          </div>
+          <div class="field">
+            <label for="msg-text">Message</label>
+            <textarea id="msg-text" name="message"></textarea>
+            <span class="error"></span>
+          </div>
+        <button class="btn" type="submit">Send message</button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="foot">
+    <p>Uni Fiber: reliable fiber internet for homes and businesses in Maramag, Bukidnon.</p>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="plans.html">Internet Plans</a></li>
+      <li><a href="announcements.html">Announcements</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+  <p class="copy">© 2026 Uni Fiber. All rights reserved.</p>
+</footer>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script src="js/main.js" defer></script>
+<script src="js/contact.js" defer></script>
+</body>
+</html>

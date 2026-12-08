@@ -1,9 +1,9 @@
-/* Contact section */
+/* Contact page */
 
 .contact{
   display:grid;
-  grid-template-columns:1fr 1.2fr;
-  gap:48px;
+  grid-template-columns:minmax(260px,1fr) 2fr;
+  gap:clamp(32px,5vw,64px);
   align-items:start
 }
 
@@ -18,6 +18,7 @@
 
 .forms{
   display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
   gap:24px
 }
 
@@ -25,7 +26,7 @@ form{
   background:var(--white);
   border:1px solid var(--line);
   padding:28px;
-  border-radius:8px
+  border-radius:10px
 }
 
 form h3{
@@ -34,11 +35,15 @@ form h3{
   margin-bottom:6px
 }
 
+.field{
+  margin-top:12px
+}
+
 label{
   display:block;
   font-size:.9rem;
   font-weight:700;
-  margin:12px 0 4px
+  margin-bottom:4px
 }
 
 input,
@@ -57,13 +62,44 @@ textarea{
   resize:vertical
 }
 
+.invalid{
+  border-color:#9B2C2C
+}
+
+.error{
+  display:block;
+  min-height:1.3em;
+  font-size:.85rem;
+  color:#9B2C2C
+}
+
 form .btn{
-  margin-top:16px
+  margin-top:8px
+}
+
+.form-status{
+  margin-top:14px;
+  padding:10px 14px;
+  border-radius:4px;
+  font-weight:700
+}
+
+.form-status:empty{
+  display:none
+}
+
+.form-status.good{
+  background:var(--pale);
+  color:var(--deep)
+}
+
+.form-status.bad{
+  background:#F8E3E3;
+  color:#9B2C2C
 }
 
 @media (max-width:760px){
   .contact{
-    grid-template-columns:1fr;
-    gap:32px
+    grid-template-columns:1fr
   }
 }
